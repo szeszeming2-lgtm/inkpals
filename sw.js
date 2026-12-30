@@ -1,7 +1,7 @@
 /* Keeps Inkpals on the device, so it opens and answers with no internet.
    This web address is shared with other apps: only caches that start with "inkpals-" are ever touched.
    Pictures from other sites are left to the browser: passing them through here would make the drawing service refuse them. */
-const VERSION = 'inkpals-shell-2026.12.29-210529';
+const VERSION = 'inkpals-shell-2026.12.29-210810';
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/balloon.js', 'js/brain.js', 'js/cast.js', 'js/engine.js', 'js/pictures.js', 'js/safety.js', 'js/share.js', 'js/store.js', 'js/thread.js', 'js/ui.js', 'js/voice.js', 'vendor/obscenity.js',
   'fonts/reggae-one.woff2', 'fonts/zen-maru-500.woff2', 'fonts/zen-maru-700.woff2', 'img/icon-192.png', 'img/icon-512.png', 'img/apple-touch-icon.png', 'manifest.webmanifest', 'NOTICES.txt'];
 for (const who of ['mirelle', 'daigo', 'brisa', 'isamu', 'juno', 'corvin', 'ondine', 'umeko', 'vexley', 'wisteria', 'bram', 'maren', 'tovik', 'pim', 'sol', 'ilse']) SHELL.push(`img/${who}.jpg`);

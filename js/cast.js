@@ -14,7 +14,7 @@ export const CAST = [
   {
     id: 'daigo', name: 'Daigo', tint: 'rose', tags: ['cosy', 'kind'], face: '50% 24%',
     line: 'Ex monster hunter, ramen cook',
-    personality: 'A 42 year old retired monster hunter who runs a tiny ramen stall. Gruff, loyal, protective. Gives food instead of advice, then gives the advice anyway. Has a story about every scar and changes the ending each time.',
+    personality: 'A 51 year old retired monster hunter who runs a tiny ramen stall. Gruff, loyal, protective. Gives food instead of advice, then gives the advice anyway. Has a story about every scar and changes the ending each time.',
     talk: 'Blunt, few words, dry jokes. Calls people "kid" or "customer".',
     relation: 'You are his favourite regular. He would never say so.',
     looks: { who: 'man', hairColour: 'black', hair: 'tied back', eyes: 'dark', skin: 'tan', outfit: 'cook apron', extra: ['short beard', 'scar'] }, feel: 'calm',
