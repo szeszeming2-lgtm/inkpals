@@ -1,0 +1,42 @@
+INKPALS: WHAT IT IS MADE WITH
+
+The characters, texts and code of Inkpals are original. These parts were made by other people.
+
+
+ON THIS SITE
+
+WebLLM 0.2.87, by the MLC team
+  Runs the chat AI inside your browser.
+  Licence: Apache 2.0        licences/web-llm.txt
+  https://github.com/mlc-ai/web-llm
+
+obscenity 0.4.6, by Joseph Liu
+  The word filter.
+  Licence: MIT               licences/obscenity.txt
+  https://github.com/jo3-l/obscenity
+
+Reggae One, by The Reggae Project Authors
+Zen Maru Gothic, by The Zen Maru Gothic Project Authors
+  The lettering. The files here only hold the letters Inkpals uses.
+  Licence: SIL Open Font License 1.1
+                             licences/reggae-one.txt
+                             licences/zen-maru-gothic.txt
+
+
+DOWNLOADED BY YOUR BROWSER, ONLY IF YOU ASK FOR IT
+
+The chat AI comes straight from https://huggingface.co/mlc-ai to your device, in the
+smaller format made by the MLC team.
+
+Llama 3.2 1B Instruct
+  Built with Llama. Llama 3.2 is licensed under the Llama 3.2 Community License,
+  Copyright (c) Meta Platforms, Inc. All Rights Reserved.
+  https://www.llama.com/llama3_2/license/
+  https://www.llama.com/llama3_2/use-policy/
+
+
+DRAWN BY A SERVICE
+
+Pollinations draws the pictures, and drew the ready-made characters.
+  https://pollinations.ai/terms
+  https://pollinations.ai/privacy
